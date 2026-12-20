@@ -1,0 +1,10 @@
+{
+    "name": "Bharathi",
+    "country": "India",
+    "city": "Chennai",
+    "skills": [
+        "Bigquery",
+        "SQL",
+        "Python"
+    ]
+}
