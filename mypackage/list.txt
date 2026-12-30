@@ -9,6 +9,16 @@ Python OOPS
         -hybrid inheritance
         -diamond problem
         -mixin
+        
+        ADDITIONALS
+        -super() & cooperative super(**kwargs)
+        -method overriding & extending (super().method())
+        -isinstance() and issubclass()
+        -object base class
+        -name mangling (__private) in inheritance
+        -class attributes & mutable attribute gotcha
+        -inheriting @classmethod & @staticmethod
+        -composition vs. inheritance ("has-a" vs "is-a")
 3) Polymorphism
         -compile time polymorhism
         -runtime polymorhism
