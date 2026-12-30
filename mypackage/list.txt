@@ -1,0 +1,133 @@
+Python OOPS
+
+1) Classes and Objects
+2) Inheritance
+        -single inheritance
+        -multiple inheritance
+        -multi level inheritance
+        -hierarchical inheritance
+        -hybrid inheritance
+        -diamond problem
+        -mixin
+3) Polymorphism
+        -compile time polymorhism
+        -runtime polymorhism
+        -duck typing
+        -method overriding
+        -method overloading
+        -operator overloading
+4) Encapsulation 
+        @property  - this is the getter
+        @setter 
+        
+        -private, protected, public
+5) Abstraction
+        -abstract class
+        -abstract method
+
+
+6) MRO Method resolution order
+
+Topics:
+
+1) Lambda function
+2) map(), filter(), reduce() function
+3) Decorator
+        -inner function
+        -function returning function
+4) Generator
+        -yield
+        -Generator expression
+5) Closure
+6) partial function
+7a) map, filter, reduce
+7b) functools module
+        -partial
+        -memoization => lru_cache/cache
+        -singledispatch
+        -wraps
+        -total_ordering
+8) Context Manager
+        -with statement
+        -contextlib module
+        -contextmanager
+        -closing
+9) Iterators and Iterables
+10) walrus operator 
+11) mutable and immutable
+12) zip()
+13) all() and any()
+14) Enumerate()
+
+
+Collections:
+
+
+1) List
+2) Set()
+3) Dict{}
+4) Tuple
+5) List comprehension
+
+Other Topics:
+
+    1) Counter
+    2) Namedtuple
+    3) Chainmap
+    4) Deque
+    5) PriorityQueue
+    6) defaultdict
+    7) OrderedDict
+
+Functions and Scope:
+
+1) *args and **kwargs
+2) Unpacking
+3) Scope
+        -global
+        -local
+        -nonlocal
+      
+Data and Memory
+
+1) Shallow vs Deepcopy
+2) is vs == (identity vs equality)
+
+Next level Topics
+1)itermodules
+2)Type Hinting
+3)Modern Standard Library
+4)Concurrency and Parallelism
+        -threading
+        -multiprocessing
+        -asyncio (async, await)
+        -concurrent.futures
+        -processpool
+        -threadpool
+
+
+Testing
+1)mypy
+2)pytest
+3)unittest
+4)debugging
+    -pdb
+    -breakpoint()
+
+FileHandling
+
+Webscraping
+1)re
+2)json
+
+Building API
+1)fastapi
+2)flask
+3)django
+
+
+Libraries
+1)numpy
+2)pandas
+3)matplotlib
+4)seaborn
